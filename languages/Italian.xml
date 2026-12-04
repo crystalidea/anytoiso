@@ -279,13 +279,13 @@
             <UpdateAlertReleaseNotes>Note di rilascio:</UpdateAlertReleaseNotes>
             <UpdateAlertRemindLater>Ricordamelo più tardi</UpdateAlertRemindLater>
             <UpdateAlertSkip>Salta questa versione</UpdateAlertSkip>
-            <UpdateAlertInstall>Installa l’aggiornamento</UpdateAlertInstall>
+            <UpdateAlertInstall>Installa aggiornamento</UpdateAlertInstall>
             <UpdateAlertAutomaticUpdates>Controlla gli aggiornamenti in automatico</UpdateAlertAutomaticUpdates>
             <MessageNoUpdateAvailable>Il programma è aggiornato!</MessageNoUpdateAvailable>
-            <MessageNoUpdateAvailableDescription>'%1' v. '%2' è la versione più recente disponibile.</MessageNoUpdateAvailableDescription>
+            <MessageNoUpdateAvailableDescription>%1 v. %2 è la versione più recente disponibile.</MessageNoUpdateAvailableDescription>
             <MessageErrorConnect>Errore durante il download.\nRiprova più tardi.</MessageErrorConnect>
             <MessageErrorParse>Errore durante il controllo del file di aggiornamento.</MessageErrorParse>
-            <UpdateProgressTitle>Aggiornamento di '%1'…</UpdateProgressTitle>
+            <UpdateProgressTitle>Aggiornamento di %1…</UpdateProgressTitle>
             <UpdateProgressCancel>Annulla</UpdateProgressCancel>
             <UpdateProgressInstallAndRelaunch>Installa e ri-esegui</UpdateProgressInstallAndRelaunch>
             <UpdateProgressStatusDownloading>Download dell’aggiornamento…</UpdateProgressStatusDownloading>
