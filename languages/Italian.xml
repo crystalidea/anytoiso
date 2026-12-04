@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <LanguageStrings version="3.8" Author="Rinaldo M. aka Whiteshark and bovirus [bovirus@gmail.com]">
     <MainWindow>
         <mnuFile>File</mnuFile>
@@ -40,6 +40,7 @@
             <buttonRefresh>Aggiorna</buttonRefresh>
             <buttonBrowseISO>Sfoglia...</buttonBrowseISO>
             <NoDiskInserted>Nessun disco CD/DVD inserito</NoDiskInserted>
+            <LoadingDrives>Caricamento unità ottiche disponibili...</LoadingDrives>
             <buttonMakeISO>Crea ISO</buttonMakeISO>
             <buttonMakeBinCue>Crea immagine BIN/CUE</buttonMakeBinCue>
             <chooseISOOrBinCueImage>Seleziona il file immagine ISO o BIN/CUE</chooseISOOrBinCueImage>
@@ -67,15 +68,24 @@
         </tabFolderToISO>
     </MainWindow>
     <LiteVersionDialog>
-        <LiteVersionLimitText>La versione lite di AnyToISO funziona solo con &lt;b&gt;immagini CD;/b&gt; (fino a 870 MB). Per funzionare con file più grandi (DVD ed altri) dovresti &lt;a href="acquistare"&gt;&gt;Acquistare la versione Professional&lt;/a&gt;. Riceverai il codice di registrazione &lt;a href="sblocco"&gt;per sbloccare il software&lt;/a&gt; dopo l'acquisto.</LiteVersionLimitText>
+        <LiteVersionLimitText>La versione lite di AnyToISO funziona solo con &lt;b&gt;immagini CD;/b&gt; (fino a 870 MB). Per funzionare con file più grandi (DVD ed altri) dovresti &lt;a href="acquistare"&gt;&gt;acquistare la versione Professional&lt;/a&gt;. Riceverai il codice di registrazione &lt;a href="sblocco"&gt;per sbloccare il software&lt;/a&gt; dopo l'acquisto.</LiteVersionLimitText>
         <buttonPurchasePro>Acquista versione Pro...</buttonPurchasePro>
     </LiteVersionDialog>
+    <LicenseKey>
+        <NotPortable>Questa chiave licenza è per la versione installata di AnyToISO.\nLa versione portatile necessita di una licenza portatile.</NotPortable>
+        <PortableTitle>AnyToISO si riavvierà come copia portatile</PortableTitle>
+        <PortableText>Questa è una licenza portatile.\nAnyToISO manterrà le sue impostazioni e la licenza in anytoiso_portable.ini accanto al programma anziché nel registro.</PortableText>
+        <Version3KeyTitle>Questa chiave licenza è per AnyToISO 3.x</Version3KeyTitle>
+        <Version3FoundTitle>La licenza AnyToISO 3</Version3FoundTitle>
+        <Version3UpgradeText>AnyToISO 4 usa un nuovo tipo di chiave licenza, quindi le chiavi della versione 3 non sbloccano la versione 4.\n\nIn qualità di proprietario di una licenza AnyToISO 3, puoi eseguire l'aggiornamento a AnyToISO 4 con uno sconto del 50%.</Version3UpgradeText>
+        <Version3UpgradeButton>Acquista con il 50% di sconto</Version3UpgradeButton>
+    </LicenseKey>
     <AboutDialog>
         <Caption>Informazioni su AnyToISO</Caption>
         <Website>Sito web:</Website>
         <Support>Supporto:</Support>
         <RunningAs>Il programma funziona come:</RunningAs>
-        <CopyRight>Questo programma per computer è protetto dalla legge e dai trattati internazionali sul diritto d'autore. La duplicazione o la distribuzione non autorizzata di questo programma, o di parti di esso, può comportare gravi sanzioni civili o penali.</CopyRight>
+        <CopyRight>Questo programma per computer è protetto dalla legge e dai trattati internazionali sul diritto d'autore.\nLa duplicazione o la distribuzione non autorizzata di questo programma, o di parti di esso, può comportare gravi sanzioni civili o penali.</CopyRight>
         <buttonPurchasePro>Acquista versione Pro...</buttonPurchasePro>
     </AboutDialog>
     <PreferencesDialog>
@@ -89,16 +99,17 @@
     </PreferencesDialog>
     <PasswordDialog>
         <Caption>Password richiesta</Caption>
-        <FileIsProtected>Il file è crittografato. Inserisci la password di decrittazione:</FileIsProtected>
+        <FileIsProtected>Il file è crittografato.\nInserisci la password di decrittazione:</FileIsProtected>
         <InvalidPassword>Password non valida</InvalidPassword>
     </PasswordDialog>
     <Messages>
         <Warning>Attenzione</Warning>
         <Question>Domanda</Question>
-        <NotEnoughDiskSpace>Lo spazio disponibile nell'unità selezionata è insufficiente (solo %1). \n\nVuoi proseguire?</NotEnoughDiskSpace>
-        <ISOAlreadyExists>Il file ISO di destinazione\n%1\nesiste già. Vuoi sovrascriverlo?</ISOAlreadyExists>
-        <FolderAlreadyExists>La cartella di destinazione\n%1\nesiste già. Vuoi sovrascrivere tutti i file esistenti che hanno lo stesso nome?</FolderAlreadyExists>
-        <CancelOperation>Sei sicuro di voler interrompere l'operazione in corso?</CancelOperation>
+        <NotEnoughDiskSpace>Lo spazio disponibile nell'unità selezionata è insufficiente (solo %1).\n\nVuoi proseguire?</NotEnoughDiskSpace>
+        <ISOAlreadyExists>Il file ISO di destinazione\n%1\nesiste già.\n\nVuoi sovrascriverlo?</ISOAlreadyExists>
+        <FolderAlreadyExists>La cartella di destinazione\n%1\nesiste già.\n\nVuoi sovrascrivere tutti i file esistenti che hanno lo stesso nome?</FolderAlreadyExists>
+        <FilesAlreadyExist>Questi file destinazione esistono già:\n%1\n\nVuoi sovrascriverli?</FilesAlreadyExist>
+        <CancelOperation>Vuoi interrompere l'operazione in corso?</CancelOperation>
     </Messages>
     <StatusMessages>
         <CheckingSourceImage>Verifica dell'immagine sorgente...</CheckingSourceImage>
@@ -111,95 +122,106 @@
         <Track>Traccia</Track>
         <ISOImageTypeFound>Rilevata immagine ISO (tipo %1)</ISOImageTypeFound>
         <CannotOpenSourceFile>Impossibile aprire il file sorgente.</CannotOpenSourceFile>
-        <CannotOpenDestFile>Impossibile aprire il file destinazione. Verifica il nome del file e le credenziali di accesso.</CannotOpenDestFile>
+        <CannotOpenDestFile>Impossibile aprire il file destinazione.\nVerifica il nome del file e le credenziali di accesso.</CannotOpenDestFile>
+        <DestinationNotSpecified>Il percorso destinazione non è stato specificato</DestinationNotSpecified>
+        <DestinationIsFolder>La destinazione '%1' è una cartella, specifica il nome del file immagine</DestinationIsFolder>
+        <DestinationIsFile>La destinazione '%1' è un file, specifica una cartella</DestinationIsFile>
+        <OutputIsSource>Il file destinazione non deve essere l'immagine sorgente o uno dei suoi file</OutputIsSource>
         <OperationTerminated>Operazione terminata dall'utente.</OperationTerminated>
         <OperationCompleted>Operazione completata.</OperationCompleted>
-        <ClickToOpenISOInExplorer>Fai clic &lt;a href="_open_local_file"&gt;qui&lt;/a&gt; per aprire in Explorer il file ISO destinazione</ClickToOpenISOInExplorer>
-        <ClickToMountISOInFinder>Fai clic &lt;a href="_open_local_file"&gt;qui&lt;/a&gt; per montare la ISO nel Finder</ClickToMountISOInFinder>
-        <ClickToOpenOutFolder>Fai clic &lt;a href="_open_local_file"&gt;qui&lt;/a&gt; per aprire la cartella destinazione</ClickToOpenOutFolder>
+        <ClickToOpenISOInExplorer>Per aprire il file ISO destinazione in Explorer fai clic &lt;a href="_open_local_file"&gt;qui&lt;/a&gt;</ClickToOpenISOInExplorer>
+        <ClickToMountISOInFinder>Per montare la ISO nel Finder fai clic &lt;a href="_open_local_file"&gt;qui&lt;/a&gt; </ClickToMountISOInFinder>
+        <ClickToOpenOutFolder>Per aprire la cartella destinazione fai clic &lt;a href="_open_local_file"&gt;qui&lt;/a&gt; </ClickToOpenOutFolder>
         <DiskToISO>
             <OpeningDevice>Apertura periferica multimediale...</OpeningDevice>
-            <TotalDataSize>Dimensione totale dati %1</TotalDataSize>
+            <CheckingDisc>Controllo del disco...</CheckingDisc>
+            <TotalDataSize>Dimensione totale dati '%1'</TotalDataSize>
             <CreatingISO>Creazione ISO...</CreatingISO>
-            <CannotCreateFromAudio>Non è possibile creare l'immagine ISO di un disco multisessione o di un disco audio. Contatta il supporto per assistenza.</CannotCreateFromAudio>
-            <PleaseUseBinCue>Usa per questi dischi l'immagine BIN/CUE</PleaseUseBinCue>
+            <CannotCreateFromAudio>Non è possibile creare l'immagine ISO di un disco multisessione o di un disco audio.\nPer assistenza contatta il supporto .</CannotCreateFromAudio>
+            <PleaseUseBinCue>Per questi dischi usa l'immagine BIN/CUE</PleaseUseBinCue>
             <BlankDiskDetected>Rilevato disco CD/DVD vuoto</BlankDiskDetected>
             <DiskNotReady>Disco CD/DVD non pronto</DiskNotReady>
             <CannotOpenDevice>Impossibile aprire il dispositivo (%1)</CannotOpenDevice>
-            <ReadError>Errore di lettura %1 Contatta il supporto per assistenza</ReadError>
-            <DeviceIsCopyProtected>Questa periferica è protetta da copia ed il settore è crittografato. Impossibile proseguire.</DeviceIsCopyProtected>
+            <ReadError>Errore di lettura %1.\nPer assistenza contatta il supporto.</ReadError>
+            <DeviceIsCopyProtected>Questa periferica è protetta da copia ed il settore è crittografato.\nImpossibile proseguire.</DeviceIsCopyProtected>
             <ISOCreationFailed>Creazione ISO fallita</ISOCreationFailed>
             <BinCueCreationFailed>Creazione immagine BIN/CUE fallita</BinCueCreationFailed>
             <CannotReadDiskToc>Lettura della TOC (tabella dei contenuti) del disco fallita</CannotReadDiskToc>
-            <CannotReadDisk>Impossibile leggere il disco. Errore: %1</CannotReadDisk>
+            <CannotReadDisk>Impossibile leggere il disco.\nErrore: %1</CannotReadDisk>
             <DiskNotPresent>Disco non presente o tipo di supporto sconosciuto</DiskNotPresent>
-            <NoTracksOnDisk>Nessuna traccia presente sul disco. Probabilmente è vuoto</NoTracksOnDisk>
+            <NoTracksOnDisk>Nessuna traccia presente sul disco.\nProbabilmente è vuoto</NoTracksOnDisk>
             <mediaType>Tipo supporto: %1</mediaType>
-            <TrackLength>Lunghezza traccia %1 settori</TrackLength>
+            <TrackLength>Lunghezza traccia '%1' settori</TrackLength>
             <TracksCount>Conteggio tracce: %1</TracksCount>
-            <WritingTrack>Scrittura traccia %1, lunghezza traccia %2 settori</WritingTrack>
-            <DiskReadingStopped>Lettura interrotta al %1</DiskReadingStopped>
-            <TrackReadingStopped>Lettura interrotta al %1. Ripresa con la traccia successiva</TrackReadingStopped>
+            <WritingTrack>Scrittura traccia '%1', lunghezza traccia '%2' settori</WritingTrack>
+            <DiskReadingStopped>Lettura interrotta al '%1'</DiskReadingStopped>
+            <TrackReadingStopped>Lettura interrotta al '%1'.\nRipresa con la traccia successiva</TrackReadingStopped>
+            <ImageIncomplete>L'immagine è stata creata, ma non è stato possibile leggere '%1' settori (%2) che erano riempiti con zeri.\nSettori illeggibili: %3</ImageIncomplete>
+            <WriteFailed>Impossibile scrivere nel file destinazione: %1</WriteFailed>
+            <DiskSizeAdjusted>Dimensione disco: '%1' settori segnalati, '%2' settori verranno letti (%3)</DiskSizeAdjusted>
         </DiskToISO>
+        <BinCue>
+            <MultipleFilesNotSupported>Questo cue sheet fa riferimento a più di un file dati, il che non è supportato.</MultipleFilesNotSupported>
+        </BinCue>
         <FolderToISO>
             <ScanningFolder>Scansione cartella sorgente...</ScanningFolder>
-            <DirectorySize>Dimensione cartella %1</DirectorySize>
+            <DirectorySize>Dimensione cartella '%1'</DirectorySize>
             <WritingISOFile>Scrittura file ISO...</WritingISOFile>
-            <SkippingBigFile>File '%1' tralasciato. E' più grande di 4 GB</SkippingBigFile>
+            <SkippingBigFile>File '%1' tralasciato.\nE' più grande di 4 GB</SkippingBigFile>
             <SkippingFile>File '%1' tralasciato.</SkippingFile>
             <BigFileWarning>Il file '%1' ha una dimensione superiore a 4 GB e non sarà visibile nel file system ISO 9660.</BigFileWarning>
-            <NestedDirectoriesLimitWarning>La struttura della cartella ha una profondità superiore a %1 livelli. Alcuni file e cartelle verranno ignorati.</NestedDirectoriesLimitWarning>
-            <UnableToOpenFile>Impossibile aprire il file '%1' per l'accesso in lettura.</UnableToOpenFile>
-            <NoExistingFolder>La cartella %1 non esiste</NoExistingFolder>
+            <NestedDirectoriesLimitWarning>La struttura della cartella ha una profondità superiore a '%1' livelli.\nAlcuni file e cartelle verranno ignorati.</NestedDirectoriesLimitWarning>
+            <UnableToOpenFile>Impossibile aprire il file '%1' con l'accesso in lettura.</UnableToOpenFile>
+            <NoExistingFolder>La cartella '%1' non esiste</NoExistingFolder>
             <failedToCreateISOImage>Creazione immagine ISO fallita</failedToCreateISOImage>
         </FolderToISO>
         <UniversalConverter>
-            <AudioCDWarning>L'immagine è un CD Audio %1. La conversione in ISO non è possibile. Puoi estrarre tutte le tracce audio in una cartella.</AudioCDWarning>
+            <AudioCDWarning>L'immagine è un CD Audio '%1'.\nLa conversione in ISO non è possibile.\nPuoi estrarre tutte le tracce audio in una cartella.</AudioCDWarning>
             <NotValidImage>Errore: questa non è un'immagine CD/DVD valida</NotValidImage>
-            <CannotFindSignature>Errore: impossibile trovare la firma ISO_9660. Raggiunto limite di 5 MB</CannotFindSignature>
+            <CannotFindSignature>Errore: impossibile trovare la firma ISO_9660.\nRaggiunto limite di 5 MB</CannotFindSignature>
             <MultiSessionImageDetected>Rilevata immagine di disco multisessione</MultiSessionImageDetected>
-            <MultiSessionNotSupported>Immagine di un disco multisessione. Queste immagini non sono supportate.</MultiSessionNotSupported>
+            <MultiSessionNotSupported>Immagine di un disco multisessione.\nQueste immagini non sono supportate.</MultiSessionNotSupported>
         </UniversalConverter>
         <NrgConverter>
-            <NrgParsingError>Errore analisi NRG. Contatta il supporto per assistenza.</NrgParsingError>
-            <NoSessionsFound>Nessuna sessione NRG rilevata. Contatta il supporto per assistenza.</NoSessionsFound>
+            <NrgParsingError>Errore analisi NRG.\nPer assistenza contatta il supporto.</NrgParsingError>
+            <NoSessionsFound>Nessuna sessione NRG rilevata.\nPer assistenza contatta il supporto.</NoSessionsFound>
         </NrgConverter>
         <ExtractISO>
             <LoadingImage>Caricamento immagine...</LoadingImage>
-            <ChooseISOFS>Questa immagine ISO comprende più filesystem. Scegli quello da estrarre:</ChooseISOFS>
+            <ChooseISOFS>Questa immagine ISO comprende più filesystem.\nScegli quello da estrarre:</ChooseISOFS>
             <ChooseISOFSCaption>Scegli il file system</ChooseISOFSCaption>
-            <ImageFound>Rilevata immagine %1</ImageFound>
+            <ImageFound>Rilevata immagine '%1'</ImageFound>
             <InvalidISO>Il file non è un'immagine ISO valida o non è attualmente supportato</InvalidISO>
         </ExtractISO>
         <UIFConverter>
             <UsingZlib>Uso decompressione zlib</UsingZlib>
             <UsingLZMA>Uso decompressione Lzma di Igor Pavlov</UsingLZMA>
-            <MixedImageFound>Rilevata immagine mista di tipo %1: decompressione in un file temporaneo...</MixedImageFound>
+            <MixedImageFound>Rilevata immagine mista di tipo '%1': decompressione in un file temporaneo...</MixedImageFound>
             <UnpackingImage>Decompressione immagine...</UnpackingImage>
         </UIFConverter>
         <DebExtract>
             <NotValidDeb>Il file non è un archivio Linux Debian (Ubuntu) valido</NotValidDeb>
         </DebExtract>
         <RpmExtract>
-            <PackageOpened>Pacchetto %1 aperto</PackageOpened>
-            <DecompressingPayload>Decompressione contenuto %1 in un file temporaneo...</DecompressingPayload>
+            <PackageOpened>Pacchetto '%1' aperto</PackageOpened>
+            <DecompressingPayload>Decompressione contenuto '%1' in un file temporaneo...</DecompressingPayload>
             <UnpackingArchive>Decompressione archivio...</UnpackingArchive>
         </RpmExtract>
         <DMG>
             <ConvertingDmgToISO>Conversione da DMG a HFS+ ISO...</ConvertingDmgToISO>
-            <Writing>Scrittura di %1...</Writing>
-            <ExtractingMainPartition>Estrazione della partizione DMG principale in un file temporaneo. Potrebbe richiedere un po' di tempo...</ExtractingMainPartition>
-            <NoVolumeFound>Nessun volume trovato. Ricerca del file system HFS+...</NoVolumeFound>
+            <Writing>Scrittura di '%1'...</Writing>
+            <ExtractingMainPartition>Estrazione della partizione DMG principale in un file temporaneo.\nPotrebbe richiedere un po' di tempo...</ExtractingMainPartition>
+            <NoVolumeFound>Nessun volume trovato.\Ricerca del file system HFS+...</NoVolumeFound>
             <ExtractingVolume>Estrazione del volume DMG (%1)...</ExtractingVolume>
             <CorruptedOrPasswordProtected>Errore: immagine DMG danneggiata o protetta da password</CorruptedOrPasswordProtected>
-            <XarArchiveDetected>Il file DMG è attualmente un archivio XAR (normalmente con il file DMS attuale all'interno) che può essere solo estratto. Per proseguire scegli l'operazione estrazione</XarArchiveDetected>
-            <openedAsMessage>Il file è aperto come %1</openedAsMessage>
+            <XarArchiveDetected>Il file DMG è attualmente un archivio XAR (normalmente con il file DMS attuale all'interno) che può essere solo estratto.\nPer proseguire scegli l'operazione estrazione.</XarArchiveDetected>
+            <openedAsMessage>Il file è aperto come '%1'</openedAsMessage>
             <DmgDisk>Immagine disco DMG</DmgDisk>
             <GPTDisk>Disco GPT</GPTDisk>
             <MBRDisk>Disco Apple</MBRDisk>
             <HFSVolume>Volume HFS+</HFSVolume>
-            <readingFileSystem>Lettura file system %1...</readingFileSystem>
-            <messageMultiplePartitions>Nel file immagine DMG ci sono partizioni multiple. Scegli la partizione da estrarre:</messageMultiplePartitions>
+            <readingFileSystem>Lettura file system '%1'...</readingFileSystem>
+            <messageMultiplePartitions>Nel file immagine DMG ci sono partizioni multiple.\nScegli la partizione da estrarre:</messageMultiplePartitions>
             <messageMultiplePartitionsTitle>Seleziona una partizione</messageMultiplePartitionsTitle>
         </DMG>
         <PDIConverter>
@@ -213,14 +235,14 @@
         <ArchiveConverter>
             <ReadingArchive>Lettura archivio...</ReadingArchive>
             <RemovingTempFiles>Rimozione file temporanei...</RemovingTempFiles>
-            <ExtractError>Impossibile estrarre in %1. Errore %2</ExtractError>
+            <ExtractError>Impossibile estrarre in '%1'.\nErrore '%2'</ExtractError>
         </ArchiveConverter>
         <TarUnpacker>
-            <SinglePackedFileFound>Rilevato file singolo pacchetto: %1. Decompressione...</SinglePackedFileFound>
+            <SinglePackedFileFound>Rilevato file singolo pacchetto: '%1'.\nDecompressione...</SinglePackedFileFound>
         </TarUnpacker>
         <XarUnpacker>
             <ReadingTOC>Lettura tabella contenuti (%1 byte)...</ReadingTOC>
-            <NestedArchiveFound>Il file estratto '%1' può essere decompresso separatamente come archivio %2 (appendi estensione manualmente)</NestedArchiveFound>
+            <NestedArchiveFound>Il file estratto '%1' può essere decompresso separatamente come archivio '%2' (appendi estensione manualmente)</NestedArchiveFound>
         </XarUnpacker>
     </StatusMessages>
     <Misc>
@@ -236,23 +258,23 @@
         <!-- This section describes Windows context menus -->
         <ConvertToISO>Converti in "%s"</ConvertToISO>
         <ConvertToISOInfo>Converti un file immagine del disco in formato ISO</ConvertToISOInfo>
-        <Extract>Estrai in "%s"</Extract>
+        <Extract>Estrai in '%s'</Extract>
         <ExtractInfo>Estrai il file immagine del disco</ExtractInfo>
-        <CreateISOFromFolder>Crea "%s"</CreateISOFromFolder>
+        <CreateISOFromFolder>Crea '%s'</CreateISOFromFolder>
         <CreateISOFromFolderInfo>Crea una immagine ISO di questa cartella con le opzioni predefinite</CreateISOFromFolderInfo>
-        <CreateISOFromFolderWithOptions>Crea "%s" con opzioni...</CreateISOFromFolderWithOptions>
+        <CreateISOFromFolderWithOptions>Crea '%s' con opzioni...</CreateISOFromFolderWithOptions>
         <CreateISOFromFolderWithOptionsInfo>Crea una immagine ISO di questa cartella specificando opzioni del file system ed etichetta del volume</CreateISOFromFolderWithOptionsInfo>
         <CreateISOFromDisk>Crea una immagine ISO di questo disco</CreateISOFromDisk>
         <CreateISOFromDiskInfo>Crea una immagine ISO del disco ottico selezionato</CreateISOFromDiskInfo>
         <CreateBINCUEFromDisk>Crea una immagine BIN/CUE di questo disco</CreateBINCUEFromDisk>
-        <CreateBINCUEFromDiskInfo>Crea una immagine BIN (raw) del disco ottico selezionato ed il corrispettivo file dati CUE</CreateBINCUEFromDiskInfo>
+        <CreateBINCUEFromDiskInfo>Crea una immagine BIN (RAW) del disco ottico selezionato ed il corrispettivo file dati CUE</CreateBINCUEFromDiskInfo>
     </ShellExtension>
     <core>
         <UpdateChecker>
-            <ReleasedOn>Rilasciato il %1</ReleasedOn>
+            <ReleasedOn>Rilasciato il '%1'</ReleasedOn>
             <CheckForUpdates>Controllo aggiornamenti…</CheckForUpdates>
             <NewVersionAvailable>È disponibile una nuova versione di %1!</NewVersionAvailable>
-            <NewVersionAvailableText>È disponibile %1 v. %2. Installata v. %3. Vuoi scaricarla ora?</NewVersionAvailableText>
+            <NewVersionAvailableText>È disponibile '%1' v. '%2'.\nInstallata v. '%3'.\nVuoi scaricarla?</NewVersionAvailableText>
             <UpdateAlertTitle>Aggiornamento software</UpdateAlertTitle>
             <UpdateAlertReleaseNotes>Note di rilascio:</UpdateAlertReleaseNotes>
             <UpdateAlertRemindLater>Ricordamelo più tardi</UpdateAlertRemindLater>
@@ -260,16 +282,16 @@
             <UpdateAlertInstall>Installa l’aggiornamento</UpdateAlertInstall>
             <UpdateAlertAutomaticUpdates>Controlla gli aggiornamenti in automatico</UpdateAlertAutomaticUpdates>
             <MessageNoUpdateAvailable>Il programma è aggiornato!</MessageNoUpdateAvailable>
-            <MessageNoUpdateAvailableDescription>%1 v. %2 è la versione più recente disponibile.</MessageNoUpdateAvailableDescription>
-            <MessageErrorConnect>Errore durante il download. Riprova più tardi.</MessageErrorConnect>
+            <MessageNoUpdateAvailableDescription>'%1' v. '%2' è la versione più recente disponibile.</MessageNoUpdateAvailableDescription>
+            <MessageErrorConnect>Errore durante il download.\nRiprova più tardi.</MessageErrorConnect>
             <MessageErrorParse>Errore durante il controllo del file di aggiornamento.</MessageErrorParse>
-            <UpdateProgressTitle>Aggiornamento di %1…</UpdateProgressTitle>
+            <UpdateProgressTitle>Aggiornamento di '%1'…</UpdateProgressTitle>
             <UpdateProgressCancel>Annulla</UpdateProgressCancel>
             <UpdateProgressInstallAndRelaunch>Installa e ri-esegui</UpdateProgressInstallAndRelaunch>
             <UpdateProgressStatusDownloading>Download dell’aggiornamento…</UpdateProgressStatusDownloading>
             <UpdateProgressExtract>Estrazione dell’aggiornamento……</UpdateProgressExtract>
             <UpdateProgressStatusReady>Pronto per installare</UpdateProgressStatusReady>
-            <UpdateProgressSize>%1 di %2</UpdateProgressSize>
+            <UpdateProgressSize>%1 / %2</UpdateProgressSize>
             <UpdateProgressB>B</UpdateProgressB>
             <UpdateProgressKB>KB</UpdateProgressKB>
             <UpdateProgressMB>MB</UpdateProgressMB>
@@ -303,16 +325,16 @@
         </QMessageBoxEx>
         <AppLicenseActivateDialog>
             <title>Sblocca versione Pro</title>
-            <infoText>Inserisci l'indirizzo email con cui hai acquistato %1 e la licenza riportata nella ricevuta per sbloccare tutte le funzioni Pro.</infoText>
+            <infoText>Per sbloccare tutte le funzioni Pro inserisci l'indirizzo email con cui hai acquistato '%1' e la licenza riportata nella ricevuta.</infoText>
             <licenseVerifyInfo>Le informazioni che inserisci potranno essere verificate via internet.</licenseVerifyInfo>
             <email>Indirizzo email</email>
             <licenseKey>Licenza</licenseKey>
             <buttonUnlock>Sblocca</buttonUnlock>
             <buttonRestoreLicense>Ripristina licenza</buttonRestoreLicense>
             <invalidLicenseTitle>Licenza non valida!</invalidLicenseTitle>
-            <invalidLicenseText>Assicurati che tutte le lettere, i numeri e i segni siano immessi nell'ordine corretto. Piuttosto che inserirli a mano, meglio fare copia-incolla dalla email ricevuta.</invalidLicenseText>
-            <invalidLicenseMismatchOS>Questa licenza è valida ma non può essere usata su %1.</invalidLicenseMismatchOS>
-            <thanksTitle>Grazie per aver acquistato %1 Pro</thanksTitle>
+            <invalidLicenseText>Assicurati che tutte le lettere, i numeri e i segni siano immessi nell'ordine corretto.\nPiuttosto che inserirli a mano, meglio fare copia-incolla dalla email ricevuta.</invalidLicenseText>
+            <invalidLicenseMismatchOS>Questa licenza è valida ma non può essere usata su '%1'.</invalidLicenseMismatchOS>
+            <thanksTitle>Grazie per aver acquistato '%1 Pro'</thanksTitle>
             <thanksInfo>Tutte le limitazioni della versione gratuita sono state rimosse, speriamo che apprezzerete l'uso della nostra app!</thanksInfo>
         </AppLicenseActivateDialog>
     </core>
