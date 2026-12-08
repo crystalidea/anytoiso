@@ -160,9 +160,6 @@
             <WriteFailed>Unable to write to the output file: %1</WriteFailed>
             <DiskSizeAdjusted>Disc size: %1 sectors reported, %2 sectors will be read (%3)</DiskSizeAdjusted>
         </DiskToISO>
-        <BinCue>
-            <MultipleFilesNotSupported>This CUE sheet references more than one data file, which is not supported.</MultipleFilesNotSupported>
-        </BinCue>
         <FolderToISO>
             <ScanningFolder>Scanning source directory...</ScanningFolder>
             <DirectorySize>Directory size is %1</DirectorySize>

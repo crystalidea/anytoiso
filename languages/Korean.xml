@@ -160,9 +160,6 @@
             <WriteFailed>출력 파일에 쓰지 못함: %1</WriteFailed>
             <DiskSizeAdjusted>디스크 크기: 보고된 섹터 수 %1, 읽을 섹터 수 %2 (%3)</DiskSizeAdjusted>
         </DiskToISO>
-        <BinCue>
-            <MultipleFilesNotSupported>이 CUE 시트는 하나 이상의 데이터 파일을 참조하며, 이는 지원되지 않습니다.</MultipleFilesNotSupported>
-        </BinCue>
         <FolderToISO>
             <ScanningFolder>원본 디렉터리를 검색하는 중...</ScanningFolder>
             <DirectorySize>디렉터리 크기는 %1입니다</DirectorySize>

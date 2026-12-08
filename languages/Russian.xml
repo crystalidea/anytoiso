@@ -160,9 +160,6 @@
             <WriteFailed>Не удалось записать в выходной файл: %1</WriteFailed>
             <DiskSizeAdjusted>Размер диска: заявлено %1 секторов, будет прочитано %2 (%3)</DiskSizeAdjusted>
         </DiskToISO>
-        <BinCue>
-            <MultipleFilesNotSupported>В этом CUE-листе указано больше одного файла данных, это не поддерживается.</MultipleFilesNotSupported>
-        </BinCue>
         <FolderToISO>
             <ScanningFolder>Сканирую исходную директорию...</ScanningFolder>
             <DirectorySize>Суммарный размер данных - %1</DirectorySize>
