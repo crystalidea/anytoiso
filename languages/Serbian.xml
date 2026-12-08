@@ -249,57 +249,57 @@
     </ShellExtension>
     <core>
         <UpdateChecker>
-            <ReleasedOn>released on %1</ReleasedOn>
-            <CheckForUpdates>Check for updates...</CheckForUpdates>
-            <NewVersionAvailable>A new version of %1 is available!</NewVersionAvailable>
-            <NewVersionAvailableText>%1 %2 is now available - you have %3. Would you like to download it now?</NewVersionAvailableText>
-            <UpdateAlertTitle>Software Update</UpdateAlertTitle>
-            <UpdateAlertReleaseNotes>Release Notes:</UpdateAlertReleaseNotes>
-            <UpdateAlertRemindLater>Remind Me Later</UpdateAlertRemindLater>
-            <UpdateAlertSkip>Skip This Version</UpdateAlertSkip>
-            <UpdateAlertInstall>Install Update</UpdateAlertInstall>
-            <UpdateAlertAutomaticUpdates>Check for updates automatically</UpdateAlertAutomaticUpdates>
-            <MessageNoUpdateAvailable>You're up to date!</MessageNoUpdateAvailable>
-            <MessageNoUpdateAvailableDescription>%1 %2 is currently the newest version available.</MessageNoUpdateAvailableDescription>
-            <MessageErrorConnect>An error occurred while downloading the update. Please try again later.</MessageErrorConnect>
-            <MessageErrorParse>An error occurred while parsing the update feed.</MessageErrorParse>
-            <UpdateProgressTitle>Updating %1</UpdateProgressTitle>
-            <UpdateProgressCancel>Cancel</UpdateProgressCancel>
-            <UpdateProgressInstallAndRelaunch>Install and Relaunch</UpdateProgressInstallAndRelaunch>
-            <UpdateProgressStatusDownloading>Downloading update...</UpdateProgressStatusDownloading>
-            <UpdateProgressExtract>Extracting update...</UpdateProgressExtract>
-            <UpdateProgressStatusReady>Ready to Install</UpdateProgressStatusReady>
-            <UpdateProgressSize>%1 of %2</UpdateProgressSize>
+            <ReleasedOn>izdato %1</ReleasedOn>
+            <CheckForUpdates>Proveri da li postoje ažuriranja...</CheckForUpdates>
+            <NewVersionAvailable>Nova verzija aplikacije %1 je dostupna!</NewVersionAvailable>
+            <NewVersionAvailableText>%1 %2 je sada dostupna – imate %3. Želite li sada da je preuzmete?</NewVersionAvailableText>
+            <UpdateAlertTitle>Ažuriranje softvera</UpdateAlertTitle>
+            <UpdateAlertReleaseNotes>Napomene o izdanju:</UpdateAlertReleaseNotes>
+            <UpdateAlertRemindLater>Podseti me kasnije</UpdateAlertRemindLater>
+            <UpdateAlertSkip>Preskoči ovu verziju</UpdateAlertSkip>
+            <UpdateAlertInstall>Instaliraj ažuriranje</UpdateAlertInstall>
+            <UpdateAlertAutomaticUpdates>Automatski proveri da li postoje ažuriranja</UpdateAlertAutomaticUpdates>
+            <MessageNoUpdateAvailable>Imate najnoviju verziju!</MessageNoUpdateAvailable>
+            <MessageNoUpdateAvailableDescription>%1 %2 je trenutno najnovija dostupna verzija.</MessageNoUpdateAvailableDescription>
+            <MessageErrorConnect>Došlo je do greške prilikom preuzimanja ažuriranja. Pokušajte ponovo kasnije.</MessageErrorConnect>
+            <MessageErrorParse>Došlo je do greške prilikom parsiranja fida za ažuriranje.</MessageErrorParse>
+            <UpdateProgressTitle>Ažuriranje aplikacije %1</UpdateProgressTitle>
+            <UpdateProgressCancel>Otkaži</UpdateProgressCancel>
+            <UpdateProgressInstallAndRelaunch>Instaliraj i ponovo pokreni</UpdateProgressInstallAndRelaunch>
+            <UpdateProgressStatusDownloading>Preuzimanje ažuriranja...</UpdateProgressStatusDownloading>
+            <UpdateProgressExtract>Raspakivanje ažuriranja...</UpdateProgressExtract>
+            <UpdateProgressStatusReady>Spremno za instalaciju</UpdateProgressStatusReady>
+            <UpdateProgressSize>%1 od %2</UpdateProgressSize>
             <UpdateProgressB>B</UpdateProgressB>
             <UpdateProgressKB>KB</UpdateProgressKB>
             <UpdateProgressMB>MB</UpdateProgressMB>
             <UpdateProgressGB>GB</UpdateProgressGB>
         </UpdateChecker>
         <LetsMoveMac>
-            <kStrMoveApplicationCouldNotMove>Could not move to Applications folder</kStrMoveApplicationCouldNotMove>
-            <kStrMoveApplicationQuestionTitle>Move to Applications</kStrMoveApplicationQuestionTitle>
-            <kStrMoveApplicationQuestionTitleHome>Move to Applications folder in your Home folder?</kStrMoveApplicationQuestionTitleHome>
-            <kStrMoveApplicationQuestionMessage>Would you like %1 to move itself to the Applications folder?</kStrMoveApplicationQuestionMessage>
-            <kStrMoveApplicationButtonMove>Move to Applications Folder</kStrMoveApplicationButtonMove>
-            <kStrMoveApplicationButtonDoNotMove>Do Not Move</kStrMoveApplicationButtonDoNotMove>
-            <kStrMoveApplicationQuestionInfoWillRequirePasswd>Note that this will require an administrator password.</kStrMoveApplicationQuestionInfoWillRequirePasswd>
-            <kStrMoveApplicationQuestionInfoInDownloadsFolder>This will keep your Downloads folder uncluttered.</kStrMoveApplicationQuestionInfoInDownloadsFolder>
+            <kStrMoveApplicationCouldNotMove>Nije moguće premestiti u fasciklu „Aplikacije“ (Applications)</kStrMoveApplicationCouldNotMove>
+            <kStrMoveApplicationQuestionTitle>Premesti u Aplikacije</kStrMoveApplicationQuestionTitle>
+            <kStrMoveApplicationQuestionTitleHome>Premestiti u fasciklu „Aplikacije“ u vašoj matičnoj fascikli (Home folder)?</kStrMoveApplicationQuestionTitleHome>
+            <kStrMoveApplicationQuestionMessage>Želite li da se %1 premesti u fasciklu „Aplikacije“?</kStrMoveApplicationQuestionMessage>
+            <kStrMoveApplicationButtonMove>Premesti u fasciklu „Aplikacije“</kStrMoveApplicationButtonMove>
+            <kStrMoveApplicationButtonDoNotMove>Ne premeštaj</kStrMoveApplicationButtonDoNotMove>
+            <kStrMoveApplicationQuestionInfoWillRequirePasswd>Imajte na umu da će za ovo biti potrebna lozinka administratora.</kStrMoveApplicationQuestionInfoWillRequirePasswd>
+            <kStrMoveApplicationQuestionInfoInDownloadsFolder>Ovo će održati vašu fasciklu „Preuzimanja“ urednom.</kStrMoveApplicationQuestionInfoInDownloadsFolder>
         </LetsMoveMac>
         <QLineEditEx>
-            <actionUndo>Undo</actionUndo>
-            <actionRedo>Redo</actionRedo>
-            <actionCut>Cut</actionCut>
-            <actionCopy>Copy</actionCopy>
-            <actionPaste>Paste</actionPaste>
-            <actionDelete>Delete</actionDelete>
-            <actionSelectAll>Select All</actionSelectAll>
+            <actionUndo>Opozovi</actionUndo>
+            <actionRedo>Ponovi</actionRedo>
+            <actionCut>Iseci</actionCut>
+            <actionCopy>Kopiraj</actionCopy>
+            <actionPaste>Nalepi</actionPaste>
+            <actionDelete>Izbriši</actionDelete>
+            <actionSelectAll>Izaberi sve</actionSelectAll>
         </QLineEditEx>
         <QMessageBoxEx>
-            <buttonOK>OK</buttonOK>
-            <buttonCancel>Cancel</buttonCancel>
-            <buttonClose>Close</buttonClose>
-            <buttonYes>Yes</buttonYes>
-            <buttonNo>No</buttonNo>
+            <buttonOK>U redu</buttonOK>
+            <buttonCancel>Otkaži</buttonCancel>
+            <buttonClose>Zatvori</buttonClose>
+            <buttonYes>Da</buttonYes>
+            <buttonNo>Ne</buttonNo>
         </QMessageBoxEx>
         <AppLicenseActivateDialog>
             <title>Otključaj Pro verziju</title>

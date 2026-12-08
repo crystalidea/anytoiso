@@ -249,26 +249,26 @@
     </ShellExtension>
     <core>
         <UpdateChecker>
-            <ReleasedOn>пусната %1</ReleasedOn>
-            <CheckForUpdates>Проверка за обновяване...</CheckForUpdates>
+            <ReleasedOn>Излязла на %1</ReleasedOn>
+            <CheckForUpdates>Проверка за актуализации...</CheckForUpdates>
             <NewVersionAvailable>Достъпна е нова версия %1!</NewVersionAvailable>
             <NewVersionAvailableText>%1 %2 е достъпна сега – вие разполагате с %3. Желаете ли да я свалите сега?</NewVersionAvailableText>
-            <UpdateAlertTitle>Обновяване на програмата</UpdateAlertTitle>
+            <UpdateAlertTitle>Актуализиране на програмата</UpdateAlertTitle>
             <UpdateAlertReleaseNotes>Бележки за версията:</UpdateAlertReleaseNotes>
             <UpdateAlertRemindLater>Напомнете ми по-късно</UpdateAlertRemindLater>
             <UpdateAlertSkip>Пропуснете тази версия</UpdateAlertSkip>
-            <UpdateAlertInstall>Инсталирайте обновяването</UpdateAlertInstall>
-            <UpdateAlertAutomaticUpdates>Проверявай автоматично за обновявания</UpdateAlertAutomaticUpdates>
+            <UpdateAlertInstall>Инсталирайте актуализацията</UpdateAlertInstall>
+            <UpdateAlertAutomaticUpdates>Проверявай автоматично за актуализации</UpdateAlertAutomaticUpdates>
             <MessageNoUpdateAvailable>Разполагате с последната версия.</MessageNoUpdateAvailable>
-            <MessageNoUpdateAvailableDescription>При вас вече е инсталирана последната версия %1 %2.</MessageNoUpdateAvailableDescription>
-            <MessageErrorConnect>При получаване на информацията за обновяване възникна грешка. Опитайте по-късно.</MessageErrorConnect>
-            <MessageErrorParse>При обработката на информацията за обновяване възникна грешка.</MessageErrorParse>
-            <UpdateProgressTitle>Обновявам %1</UpdateProgressTitle>
+            <MessageNoUpdateAvailableDescription>Вече е инсталирана последната версия %1 %2.</MessageNoUpdateAvailableDescription>
+            <MessageErrorConnect>При получаване на информация за актуализации възникна грешка. Опитайте по-късно.</MessageErrorConnect>
+            <MessageErrorParse>При обработката на информация за актуализации възникна грешка.</MessageErrorParse>
+            <UpdateProgressTitle>Актуализиране на %1</UpdateProgressTitle>
             <UpdateProgressCancel>Отмени</UpdateProgressCancel>
             <UpdateProgressInstallAndRelaunch>Инсталирай и рестартирай програмата</UpdateProgressInstallAndRelaunch>
-            <UpdateProgressStatusDownloading>Изтеглям обновяването...</UpdateProgressStatusDownloading>
-            <UpdateProgressExtract>Разопаковам обновяването...</UpdateProgressExtract>
-            <UpdateProgressStatusReady>Готов за инсталиране</UpdateProgressStatusReady>
+            <UpdateProgressStatusDownloading>Актуализацията се изтегля...</UpdateProgressStatusDownloading>
+            <UpdateProgressExtract>Разопаковане...</UpdateProgressExtract>
+            <UpdateProgressStatusReady>Готово за инсталиране</UpdateProgressStatusReady>
             <UpdateProgressSize>%1 от %2</UpdateProgressSize>
             <UpdateProgressB>Б</UpdateProgressB>
             <UpdateProgressKB>КБ</UpdateProgressKB>
@@ -282,22 +282,22 @@
             <kStrMoveApplicationQuestionMessage>Бихте ли искали %1 да премести себе си в папката за приложения?</kStrMoveApplicationQuestionMessage>
             <kStrMoveApplicationButtonMove>Премести в папката за приложения</kStrMoveApplicationButtonMove>
             <kStrMoveApplicationButtonDoNotMove>Не премествай</kStrMoveApplicationButtonDoNotMove>
-            <kStrMoveApplicationQuestionInfoWillRequirePasswd>Това ще изиска адмистраторската ви парола.</kStrMoveApplicationQuestionInfoWillRequirePasswd>
-            <kStrMoveApplicationQuestionInfoInDownloadsFolder>Това ще предпази папката ви с изтегляния от затрупване.</kStrMoveApplicationQuestionInfoInDownloadsFolder>
+            <kStrMoveApplicationQuestionInfoWillRequirePasswd>Това действие ще изиска администраторската ви парола.</kStrMoveApplicationQuestionInfoWillRequirePasswd>
+            <kStrMoveApplicationQuestionInfoInDownloadsFolder>Това ще запази папката Ви за изтегляния чиста.</kStrMoveApplicationQuestionInfoInDownloadsFolder>
         </LetsMoveMac>
         <QLineEditEx>
             <actionUndo>Отмени</actionUndo>
-            <actionRedo>Отмени отмяната</actionRedo>
-            <actionCut>Изрежи</actionCut>
-            <actionCopy>Копирай</actionCopy>
-            <actionPaste>Постави</actionPaste>
-            <actionDelete>Изтрий</actionDelete>
+            <actionRedo>Отмяна на отмяната</actionRedo>
+            <actionCut>Изрязване</actionCut>
+            <actionCopy>Копиране</actionCopy>
+            <actionPaste>Поставяне</actionPaste>
+            <actionDelete>Изтриване</actionDelete>
             <actionSelectAll>Избери всички</actionSelectAll>
         </QLineEditEx>
         <QMessageBoxEx>
             <buttonOK>ОК</buttonOK>
-            <buttonCancel>Отмени</buttonCancel>
-            <buttonClose>Затвори</buttonClose>
+            <buttonCancel>Отмяна</buttonCancel>
+            <buttonClose>Затваряне</buttonClose>
             <buttonYes>Да</buttonYes>
             <buttonNo>Не</buttonNo>
         </QMessageBoxEx>
