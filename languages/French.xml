@@ -198,7 +198,7 @@
             <GPTDisk>Disque GPT</GPTDisk>
             <MBRDisk>Disque d'Apple</MBRDisk>
             <HFSVolume>Volume HFS+</HFSVolume>
-            <readingFileSystem>Contenu de système de fichier HFS + de lecture...</readingFileSystem>
+            <readingFileSystem>Lecture du système de fichiers %1...</readingFileSystem>
             <messageMultiplePartitions>Il ya plusieurs partitions à l'intérieur de l'image DMG, s'il vous plaît choisir l'un d'eux pour extraire:</messageMultiplePartitions>
             <messageMultiplePartitionsTitle>Sélectionner une partition</messageMultiplePartitionsTitle>
         </DMG>
